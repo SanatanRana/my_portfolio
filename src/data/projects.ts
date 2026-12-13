@@ -314,8 +314,8 @@ export const projectsData: ProjectItem[] = [
       },
     ],
     githubUrl: "https://github.com/SanatanRana/Smart-Food",
-    liveUrl: "",
-    status: "Completed",
+    liveUrl: "https://smartfood.sanatanrana.me",
+    status: "Live",
     overview:
       "Smarther is a clean frontend web application showcasing restaurant discovery, real-time cuisine filtering, search, and cart interactions using HTML, CSS, and JavaScript.",
     problem:
