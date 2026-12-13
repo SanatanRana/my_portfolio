@@ -1,0 +1,29 @@
+---
+title: "JWT Authentication & Clean APIs in Spring Boot Applications"
+subtitle: "Practical security patterns learned while building institutional management backends."
+description: "Notes on structuring stateless JWT authentication, role checks, and predictable REST responses in Spring Boot."
+category: "Technology"
+publishedAt: "2026-03-18"
+coverImage: "/images/projects/school-fee.svg"
+author: "Sanatan Rana"
+featured: false
+tags: ["Java", "Spring Boot", "JWT", "REST APIs"]
+---
+
+## Why Stateless Authentication Fits Modern Web Apps
+
+When a Spring Boot backend serves a decoupled React or Next.js frontend, stateless **JSON Web Tokens (JWT)** keep authentication scalable without relying on server-side session memory.
+
+## Core Principles I Follow
+
+### Keep Security Filters Focused
+
+A dedicated JWT validation filter should parse the `Authorization: Bearer <token>` header, verify the signature, populate the security context cleanly, and let downstream endpoints focus purely on business logic.
+
+### Separate Public vs. Protected Routes Explicitly
+
+In applications like a **School Fee Management System**, clearly distinguishing public login endpoints from role-protected administrative fee routes avoids subtle authorization gaps.
+
+### Return Consistent Error Payloads
+
+Whether a token is expired or a request payload fails validation, returning structured JSON with proper HTTP status codes (`401`, `403`, `400`) makes debugging and frontend error states effortless.

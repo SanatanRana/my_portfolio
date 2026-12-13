@@ -1,0 +1,31 @@
+---
+title: "Designing LearnGen: Lessons from Building a Full-Stack LMS with Spring Boot and React"
+subtitle: "How decoupling REST APIs, database modeling, and responsive UI shaped my approach to real-world software engineering."
+description: "Architectural takeaways from building LearnGen using Java, Spring Boot, MySQL, React, and Tailwind CSS."
+category: "Programming"
+publishedAt: "2026-04-12"
+coverImage: "/images/projects/learngen.png"
+author: "Sanatan Rana"
+featured: true
+tags: ["Spring Boot", "React", "MySQL", "Architecture"]
+---
+
+## Why Build a Learning Management System?
+
+Classroom assignments often focus on isolated snippets of code, but real software lives at the intersection of user experience, API design, and persistent relational data. Building **LearnGen** gave me the opportunity to connect all three layers into a cohesive product.
+
+## Structuring the Backend with Spring Boot & MySQL
+
+On the server side, keeping responsibilities separated between controllers, services, and JPA repositories made iteration significantly cleaner:
+
+- **Clear DTO boundaries:** Returning structured response objects instead of raw database entities prevented accidental data exposure and made frontend integration predictable.
+- **Relational consistency:** Modeling courses, categories, enrollments, and users cleanly in MySQL enforced integrity at the storage layer.
+- **Validation early:** Catching malformed requests before they reach business logic keeps error handling uniform across endpoints.
+
+## Crafting a Fast Frontend in React & Tailwind CSS
+
+On the client side, the focus was clarity—clean course cards, intuitive search and category filtering, and dedicated authentication and dashboard routes. Deploying the frontend separately under a custom subdomain (`lms.sanatanrana.me`) also taught an essential real-world lesson about **CORS configuration**, environment-specific API URLs, and production debugging.
+
+## Key Takeaway
+
+Every full-stack build teaches you that deployment and integration are half the engineering. Writing clean code locally is step one; making frontend, backend, and database communicate reliably in production is where real growth happens.

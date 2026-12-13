@@ -1,0 +1,62 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1567 >>
+stream
+BT
+/F1 12 Tf
+50 760 Td
+16 TL
+(SANATAN RANA) Tj
+T* (Computer Science Graduate | Software Developer | Aspiring Entrepreneur) Tj
+T* (Email: sanatanr41@gmail.com | github.com/SanatanRana | linkedin.com/in/sanatanrana) Tj
+T* (Website: https://sanatanrana.me | YouTube: youtube.com/@Ogsssssssss) Tj
+T* ( ) Tj
+T* (EDUCATION) Tj
+T* (- B.Tech CSE, Oriental Institute of Science & Technology, Bhopal \(2022-2026\) | CGPA: 8.06/10) Tj
+T* (- Class XII, Keshav English Higher Secondary School, Waraseoni \(2021\) | 84.6%) Tj
+T* (- Class X, Keshav English Higher Secondary School, Waraseoni \(2019\) | 83.8%) Tj
+T* ( ) Tj
+T* (TECHNICAL SKILLS) Tj
+T* (- Languages: Java, Python, SQL, C, JavaScript) Tj
+T* (- Frameworks: Spring Boot, Spring Security, React, Tailwind CSS) Tj
+T* (- Databases & Tools: MySQL, Git, GitHub, Maven, Postman, IntelliJ, Docker) Tj
+T* (- Core Concepts: RESTful APIs, Microservices, JWT Auth, Hibernate/JPA, DSA) Tj
+T* ( ) Tj
+T* (KEY PROJECTS) Tj
+T* (- LearnGen \(LMS + Google Gemini AI\) - Spring Boot, React, Tailwind CSS, MySQL) Tj
+T* (- Votezy \(Secure E-Voting System\) - Java, Spring Boot, MySQL, Docker, JWT) Tj
+T* (- BlogHub \(Full Stack Blogging Platform\) - Java, Spring Boot, Hibernate, MySQL, JWT) Tj
+T* (- School Fee Management System - Spring Boot, MySQL, REST APIs, JWT) Tj
+T* ( ) Tj
+T* (ACHIEVEMENTS & CERTIFICATIONS) Tj
+T* (- National Cadet Corps \(NCC\) 'B' and 'C' Certificate Holder) Tj
+T* (- Solved 250+ Algorithmic Problems on CodeChef & LeetCode) Tj
+T* (- Java Foundation Certification \(Infosys Springboard\) & DSA Certification) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001860 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1930
+%%EOF
